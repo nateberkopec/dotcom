@@ -17,7 +17,7 @@ jobs:
           cache: npm
       - name: Install node dependencies
         run: npm ci
-      - uses: ruby/setup-ruby@afeafc3d1ab54a631816aba4c914a0081c12ff2f # v1.310.0
+      - uses: ruby/setup-ruby@13841a643d859a0b8166ebb0211afbf488121be4 # v1.346.0
         with:
           bundler-cache: true
       - name: Run test suite
