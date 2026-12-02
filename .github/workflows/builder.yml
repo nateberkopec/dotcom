@@ -13,6 +13,7 @@ jobs:
         cache: npm
     - uses: ruby/setup-ruby@13841a643d859a0b8166ebb0211afbf488121be4 # v1.346.0
       with:
+        ruby-version: '4.0'
         bundler-cache: true # runs 'bundle install' and caches installed gems automatically
     - name: install node deps
       run: npm ci
